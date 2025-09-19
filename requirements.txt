@@ -1,0 +1,5 @@
+# requirements.txt
+PyQt6
+bosdyn-client
+bosdyn-api
+bosdyn-core
